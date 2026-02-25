@@ -1,0 +1,21 @@
+{
+  "name": "wordle",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start":"webpack serve"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "rxjs": "^7.8.2",
+    "webpack": "^5.105.2",
+    "webpack-dev-server": "^5.2.3"
+  },
+  "devDependencies": {
+    "webpack-cli": "^6.0.1"
+  }
+}
